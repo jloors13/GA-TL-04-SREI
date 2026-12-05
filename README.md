@@ -161,8 +161,9 @@ el calendario vacío, el borrador parcial y cuerpos con aforo inválido.
 
 ## Uso de inteligencia artificial
 
-Se utilizó ChatGPT/Codex para preparar y ampliar el contrato, generar los JSON
-de Postman, redactar documentación y comprobar la coherencia entre ejemplos.
+Se utilizó ChatGPT (GPT 6.1 Astra) como apoyo para estructurar el contrato,
+sus ejemplos y la documentación, revisar la redacción, corregir formatos y
+verificar la coherencia entre el contrato, Postman y el documento técnico.
 La revisión académica y la comprensión del diseño corresponden al estudiante.
 No se presentan peticiones ejecutadas, aprobaciones del docente ni aportes de
 otras personas que no se hayan verificado. La declaración también consta en el
